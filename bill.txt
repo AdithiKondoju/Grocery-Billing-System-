@@ -1,0 +1,23 @@
+------ BILL ------
+Customer Name: Harshitha
+
+Name       Qty    Price    Amount  
+bottles    2      50.00    100.00  
+spoons     5      20.00    100.00  
+sauces     1      100.00   100.00  
+
+Total Amount: 300.0------ BILL ------
+Customer Name: Adithi
+
+Name       Qty    Price    Amount  
+salt       2      30.00    60.00   
+spoons     5      20.00    100.00  
+
+Total Amount: 160.0------ BILL ------
+Customer Name: Harshitha
+
+Name       Qty    Price    Amount  
+chocolates 5      10.00    50.00   
+pens       20     5.00     100.00  
+
+Total Amount: 150.0
